@@ -1,0 +1,18 @@
+{
+  "name": "Dirra's Little World",
+  "short_name": "Dirra's World",
+  "description": "A little world, made just for you.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#FFF8ED",
+  "theme_color": "#FFD6E7",
+  "icons": [
+    {
+      "src": "/assets/ui/dirra-portrait.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

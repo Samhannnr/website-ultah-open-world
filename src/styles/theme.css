@@ -1,0 +1,44 @@
+:root {
+  /* Core Pastel Storybook Palette */
+  --color-soft-pink: #FFD6E7;
+  --color-lavender: #DCD6FF;
+  --color-cream: #FFF8ED;
+  --color-baby-blue: #CDEBFF;
+  --color-mint-green: #BFE8CF;
+  --color-dark-plum: #493B59;
+  --color-soft-yellow: #FFE8A3;
+
+  /* UI & Scrapbook Paper Supporting Tokens */
+  --color-pink-accent: #F49AC1;
+  --color-mint-accent: #7CC9A1;
+  --color-lavender-accent: #A99CF0;
+  --color-plum-muted: #706182;
+  --color-paper-warm: #FFFDF8;
+  --color-paper-kraft: #F5E6D3;
+  --color-paper-line: rgba(112, 97, 130, 0.14);
+  --color-surface: rgba(255, 248, 237, 0.94);
+  --color-border: rgba(73, 59, 89, 0.16);
+  --color-ink-stamp: #D95D89;
+
+  /* Typography */
+  --font-heading: 'Fredoka', 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-handwritten: 'Caveat', cursive;
+
+  /* Radii & Tactile Scrapbook Shadows */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 12px 30px rgba(73, 59, 89, 0.13);
+  --shadow-card: 0 6px 18px rgba(73, 59, 89, 0.1);
+  --shadow-paper-stack:
+    0 2px 5px rgba(73, 59, 89, 0.08),
+    0 12px 26px rgba(73, 59, 89, 0.14),
+    0 22px 44px rgba(73, 59, 89, 0.08);
+  --shadow-sticker: 0 3px 8px rgba(73, 59, 89, 0.16);
+
+  /* Expressive Motion Curves */
+  --ease-spring: cubic-bezier(0.22, 1.28, 0.36, 1);
+  --ease-paper: cubic-bezier(0.2, 0.85, 0.25, 1);
+}

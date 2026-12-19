@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "dist-test",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "allowImportingTsExtensions": false,
+    "types": []
+  },
+  "include": [
+    "src/game/utils/isoMath.ts",
+    "src/game/maps/welcomeGardenMap.ts",
+    "src/game/systems/CollisionGrid.ts",
+    "src/game/systems/AStarPathfinder.ts",
+    "src/systems/ProgressManager.ts",
+    "src/data/worldConfig.ts",
+    "src/types/game.ts"
+  ]
+}
